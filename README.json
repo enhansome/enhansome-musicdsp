@@ -15,11 +15,11 @@
             "id": 3884981,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T22:51:06Z",
-            "open_issues": 512,
+            "last_commit": "2026-11-30T13:46:47Z",
+            "open_issues": 513,
             "owner": "juce-framework",
             "repo": "JUCE",
-            "stars": 9186,
+            "stars": 9191,
             "topics": [
               "aax",
               "au",
@@ -53,7 +53,7 @@
             "open_issues": 25,
             "owner": "steinbergmedia",
             "repo": "vst3sdk",
-            "stars": 2411,
+            "stars": 2413,
             "topics": [
               "audio",
               "ios",
@@ -164,7 +164,7 @@
             "open_issues": 25,
             "owner": "sudara",
             "repo": "pamplejuce",
-            "stars": 783,
+            "stars": 784,
             "topics": [
               "audio",
               "catch2",
@@ -249,7 +249,7 @@
             "open_issues": 5,
             "owner": "iPlug2",
             "repo": "iPlug2OOS",
-            "stars": 160,
+            "stars": 161,
             "topics": [
               "actions",
               "audiounit",
@@ -304,8 +304,8 @@
             "id": 54825678,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-11-24T02:31:17Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-01T05:02:29Z",
+            "open_issues": 11,
             "owner": "cycfi",
             "repo": "elements",
             "stars": 3740,
@@ -360,7 +360,7 @@
             "id": 46066978,
             "language": "C",
             "license": "ISC",
-            "last_commit": "2026-11-29T17:54:29Z",
+            "last_commit": "2026-12-01T03:22:14Z",
             "open_issues": 7,
             "owner": "lv2",
             "repo": "pugl",
@@ -391,7 +391,7 @@
             "open_issues": 1,
             "owner": "cycfi",
             "repo": "q",
-            "stars": 1462,
+            "stars": 1464,
             "topics": [
               "audio",
               "audio-processing",
@@ -499,7 +499,7 @@
             "id": 7949127,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-17T07:16:58Z",
+            "last_commit": "2026-12-01T03:25:05Z",
             "open_issues": 0,
             "owner": "madrona-labs",
             "repo": "madronalib",
@@ -604,10 +604,10 @@
             "language": "C++",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-18T15:54:52Z",
-            "open_issues": 448,
+            "open_issues": 449,
             "owner": "MTG",
             "repo": "essentia",
-            "stars": 3825,
+            "stars": 3826,
             "topics": [
               "audio",
               "audio-analysis",
@@ -638,7 +638,7 @@
             "open_issues": 16,
             "owner": "libAudioFlux",
             "repo": "audioFlux",
-            "stars": 3388,
+            "stars": 3387,
             "topics": [
               "audio",
               "audio-analysis",
@@ -712,11 +712,11 @@
             "id": 72926839,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T23:51:28Z",
-            "open_issues": 163,
+            "last_commit": "2026-12-01T07:13:52Z",
+            "open_issues": 166,
             "owner": "grame-cncm",
             "repo": "faust",
-            "stars": 3224,
+            "stars": 3225,
             "topics": [
               "audio",
               "c",
@@ -865,7 +865,7 @@
             "open_issues": 146,
             "owner": "surge-synthesizer",
             "repo": "surge",
-            "stars": 4182,
+            "stars": 4189,
             "topics": [
               "audio-units",
               "synthesizer",
@@ -890,7 +890,7 @@
             "open_issues": 43,
             "owner": "mtytel",
             "repo": "vital",
-            "stars": 2231,
+            "stars": 2232,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:36.095Z"
@@ -934,8 +934,8 @@
             "id": 320636477,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-30T01:02:55Z",
-            "open_issues": 3614,
+            "last_commit": "2026-12-01T08:46:08Z",
+            "open_issues": 3564,
             "owner": "WebKit",
             "repo": "WebKit",
             "stars": 10404,
@@ -964,10 +964,10 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2026-11-28T15:11:54Z",
-            "open_issues": 1134,
+            "open_issues": 1139,
             "owner": "supercollider",
             "repo": "supercollider",
-            "stars": 6864,
+            "stars": 6865,
             "topics": [
               "algorithmic-composition",
               "audio",
@@ -1000,11 +1000,11 @@
             "id": 65670631,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T23:33:45Z",
+            "last_commit": "2026-12-01T03:23:47Z",
             "open_issues": 328,
             "owner": "BespokeSynth",
             "repo": "BespokeSynth",
-            "stars": 4779,
+            "stars": 4783,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:36.095Z"
@@ -1025,7 +1025,7 @@
             "open_issues": 307,
             "owner": "VCVRack",
             "repo": "Rack",
-            "stars": 4473,
+            "stars": 4474,
             "topics": [
               "vcvrack"
             ]
@@ -1048,7 +1048,7 @@
             "open_issues": 77,
             "owner": "asb2m10",
             "repo": "dexed",
-            "stars": 3697,
+            "stars": 3699,
             "topics": [
               "dx7",
               "vst"
@@ -1109,7 +1109,7 @@
             "id": 18047592,
             "language": "C",
             "license": "LGPL-2.1",
-            "last_commit": "2026-11-30T00:19:31Z",
+            "last_commit": "2026-11-30T18:57:11Z",
             "open_issues": 59,
             "owner": "csound",
             "repo": "csound",
@@ -1130,8 +1130,8 @@
             "id": 156860418,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T19:07:51Z",
-            "open_issues": 50,
+            "last_commit": "2026-11-30T15:29:27Z",
+            "open_issues": 53,
             "owner": "Tracktion",
             "repo": "tracktion_engine",
             "stars": 1472,
@@ -1184,7 +1184,7 @@
             "open_issues": 36,
             "owner": "pierreguillot",
             "repo": "Camomile",
-            "stars": 1000,
+            "stars": 1001,
             "topics": [
               "audio",
               "audio-plugin",
@@ -1338,7 +1338,7 @@
             "open_issues": 33,
             "owner": "sdatkinson",
             "repo": "neural-amp-modeler",
-            "stars": 3178,
+            "stars": 3180,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:36.095Z"
@@ -1422,7 +1422,7 @@
             "open_issues": 10,
             "owner": "pichenettes",
             "repo": "eurorack",
-            "stars": 3385,
+            "stars": 3387,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:36.095Z"
@@ -1491,7 +1491,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:16:18.199Z",
+    "last_updated": "2026-12-01T08:55:37.653Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of my favourite music DSP and audio programming resources",
@@ -1503,7 +1503,7 @@
       "open_issues": 10,
       "owner": "olilarkin",
       "repo": "awesome-musicdsp",
-      "stars": 3066,
+      "stars": 3067,
       "topics": [
         "audio",
         "audiounit",
